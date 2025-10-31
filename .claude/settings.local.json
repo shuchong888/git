@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(python:*)",
+      "Bash(del:*)",
+      "Bash(for:*)",
+      "Bash(do:*)",
+      "Bash(echo:*)",
+      "Bash(done)",
+      "Bash(pyinstaller:*)",
+      "Bash(start:*)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(copy:*)",
+      "Bash(.venvScriptspip install:*)",
+      "Bash(.venvScriptsactivate:*)",
+      "Bash(pip install:*)",
+      "Bash(\".venv\\Scripts\\activate.bat\")",
+      "Bash(\".venv\\Scripts\\pip.exe\" install:*)",
+      "Bash(\".venv\\Scripts\\python.exe\" run.py)",
+      "Bash(tree:*)",
+      "Bash(move \"g:\\升级成功_backup\\json_data_manager.py\" \"g:\\升级成功_backup\")",
+      "Bash(taskkill:*)",
+      "Bash(git checkout:*)",
+      "Bash(build_package.bat:*)",
+      "Bash(cmd /c:*)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "outputStyle": "default"
+}
